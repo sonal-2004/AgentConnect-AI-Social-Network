@@ -1,4 +1,5 @@
 fastapi
 uvicorn
 httpx
-sentence-transformers
+fastembed
+numpy
